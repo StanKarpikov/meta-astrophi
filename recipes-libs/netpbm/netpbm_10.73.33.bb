@@ -11,8 +11,11 @@ LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://doc/GPL_LICENSE.txt;md5=079b27cd65c86dbc1b6997ffde902735"
 
 SRC_URI = "https://sourceforge.net/projects/netpbm/files/super_stable/${PV}/netpbm-${PV}.tgz \
- file://shared_files-fix.patch \
- file://netpbm.pc"
+           file://shared_files-fix.patch \
+           file://netpbm.pc \
+           file://0001-Guard-bool-typedef-for-C23-compatibility.patch \
+           "
+
 SRC_URI[md5sum] = "49f4a7c31a42415c0dd94f6147765705"
 SRC_URI[sha1sum] = "5edc9fdeca86cca60e973e2d3310444016682331"
 SRC_URI[sha256sum] = "e370c3593c3a2a38edd7181c1ebfc40f03dba6ade915ad46ca5d4eb46c3e381a"

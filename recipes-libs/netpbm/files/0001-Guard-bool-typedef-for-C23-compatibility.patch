@@ -1,0 +1,24 @@
+From 76a529fb96587a094114e49c49a34ad0b232e0c5 Mon Sep 17 00:00:00 2001
+From: Stanislav <stankarpikov@gmail.com>
+Date: Fri, 2 Jan 2026 12:19:28 +0000
+Subject: [PATCH] Guard bool typedef for C23 compatibility
+
+---
+ buildtools/libopt.c | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/buildtools/libopt.c b/buildtools/libopt.c
+index a0bf1cd..d7bbab8 100644
+--- a/buildtools/libopt.c
++++ b/buildtools/libopt.c
+@@ -88,7 +88,10 @@
+ #include <stdlib.h>
+ #include <stdio.h>
+ 
++#if 0
+ typedef unsigned char bool;
++#endif
++
+ #ifndef TRUE
+ #define TRUE (1)
+ #endif
